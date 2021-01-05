@@ -29,16 +29,16 @@ Colección de datos de entrenamiento una vez realizado el proceso de limpieza de
 
 ### CodePra2.Rmd
 
-Fichero RMarkdown. Solución de la práctica
+Fichero RMarkdown. Solución de la práctica en Rmarkdown
 
 
-### CodePra2.docx
+### InformePractica2.pdf
 
-Fichero docx. Solución de la práctica
+Fichero pdf. Solución de la práctica. Informe en pdf,
 
 
 ### CodePra2.html
-Fichero html. Solución de la práctica
+Fichero html. Solución de la práctica en html.
 
 
 
