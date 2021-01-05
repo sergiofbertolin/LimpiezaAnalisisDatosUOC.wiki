@@ -13,7 +13,7 @@ Enrique Javier Andrés Orera
 
 ### README.md
 
-Fichero markdown con el enunciado de la práctica
+Fichero markdown con los contenidos del repositorio y una breve descripción de los archivos
 
 
 ### train.csv
