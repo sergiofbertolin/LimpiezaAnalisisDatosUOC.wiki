@@ -50,7 +50,7 @@ Fichero RMarkdown. Solución de la práctica en Rmarkdown
 
 ### InformePractica2.pdf
 
-Fichero pdf. Solución de la práctica. Informe en pdf,
+Fichero pdf. Solución de la práctica. Informe en pdf.
 
 
 ### CodePra2.html
