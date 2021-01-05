@@ -10,6 +10,12 @@ Enrique Javier Andrés Orera
 
 ## Descripción de los ficheros
 
+
+### README.md
+
+Fichero markdown con el enunciado de la práctica
+
+
 ### train.csv
 
 Colección de datos de entrenamiento parte de una competición activa de Kaggle. El objeto de esta competición es la realización de análisis predictivo sobre qué pasajeros sobrevivieron al naufragio del Titanic
